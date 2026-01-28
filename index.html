@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đếm ngược</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">Đồng hồ đếm ngược</h1>
+        <div class="input-group">
+            <div id="error-message"></div>
+            <input type="datetime-local" id="user-date">
+            <button onclick="updateTarget()">Bắt đầu đếm</button>
+        </div>
+        <div class="countdown" data-target-date="2026-01-28T20:00:00">
+            <div><span class="days">00</span>
+                <p> Ngày</p>
+            </div>
+            <div><span class="hours">00</span>
+                <p> Giờ</p>
+            </div>
+            <div><span class="minutes">00</span>
+                <p> Phút</p>
+            </div>
+            <div><span class="seconds">00</span>
+                <p> Giây</p>
+            </div>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="countdown.js" defer></script>
+</body>
+
+</html>
